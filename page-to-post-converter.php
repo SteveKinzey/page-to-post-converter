@@ -1,4 +1,6 @@
 <?php
+defined( 'ABSPATH' ) or die( 'No script kiddies please!' );
+
 include_once( ABSPATH . 'wp-admin/includes/plugin.php' );
 /**
  * Plugin Name: SK America Page to Post Converter
@@ -11,7 +13,6 @@ include_once( ABSPATH . 'wp-admin/includes/plugin.php' );
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  */
 
-defined( 'ABSPATH' ) or die( 'No script kiddies please!' );
 
 // Admin Settings Menu
 add_action('admin_menu', function() {
